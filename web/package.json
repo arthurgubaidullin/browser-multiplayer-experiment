@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@automerge/automerge": "^2.2.9",
-    "@preact/signals": "^2.2.0",
+    "@preact/signals": "^2.5.1",
     "preact": "^10.26.5"
   },
   "devDependencies": {
